@@ -1,0 +1,5 @@
+analyzer:
+  errors:
+    # Flutter 3.50 is moving Material widgets to their own package. The built-in
+    # ones still work in the Flutter version this project is pinned to.
+    deprecated_member_use: ignore
