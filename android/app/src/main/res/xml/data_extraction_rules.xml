@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android can copy the records to the owner's Google account (25 MB limit, so photos are left out). -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="app_flutter/bills"/>
+        <exclude domain="root" path="app_flutter/private"/>
+    </cloud-backup>
+</data-extraction-rules>
